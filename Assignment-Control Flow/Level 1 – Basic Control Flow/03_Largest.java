@@ -13,9 +13,17 @@ class Largest {
         System.out.print("Enter third number: ");
         int c = scan.nextInt();
 
-        System.out.println("Is the first number the largest? " + (a >= b && a >= c));
-        System.out.println("Is the second number the largest? " + (b >= a && b >= c));
-        System.out.println("Is the third number the largest? " + (c >= a && c >= b));
+        if (a >= b && a >= c) {
+            System.out.println("First number is the largest");
+        }
+
+        if (b >= a && b >= c) {
+            System.out.println("Second number is the largest");
+        }
+
+        if (c >= a && c >= b) {
+            System.out.println("Third number is the largest");
+        }
 
         scan.close();
     }

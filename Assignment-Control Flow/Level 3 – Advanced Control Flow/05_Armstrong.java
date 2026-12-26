@@ -24,7 +24,7 @@ class Armstrong {
                 System.out.println(original + " is not an Armstrong Number");
             }
         } else {
-            System.out.println("Enter a positive number.");
+            System.out.println("Invalid Input !!");
         }
 
         scan.close();

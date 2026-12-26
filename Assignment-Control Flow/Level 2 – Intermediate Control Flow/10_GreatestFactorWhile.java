@@ -22,7 +22,7 @@ class GreatestFactorWhile {
 
             System.out.println("Greatest factor: " + greatestFactor);
         } else {
-            System.out.println("Enter a positive number.");
+            System.out.println("Invalid Input !!");
         }
 
         scan.close();

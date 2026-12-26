@@ -24,7 +24,7 @@ class FizzBuzzWhile {
                 i++;
             }
         } else {
-            System.out.println("Enter a positive number.");
+            System.out.println("Invalid Input!!");
         }
 
         scan.close();

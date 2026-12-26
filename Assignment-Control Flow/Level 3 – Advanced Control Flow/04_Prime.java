@@ -7,20 +7,20 @@ class Prime {
         System.out.print("Enter a number: ");
         int num = scan.nextInt();
 
-        boolean isPrime = true;
+        boolean prime = true;
 
         if (num <= 1) {
-            isPrime = false;
+            prime = false;
         } else {
             for (int i = 2; i < num; i++) {
                 if (num % i == 0) {
-                    isPrime = false;
+                    prime = false;
                     break;
                 }
             }
         }
 
-        if (isPrime) {
+        if (prime) {
             System.out.println(num + " is a Prime Number");
         } else {
             System.out.println(num + " is not a Prime Number");

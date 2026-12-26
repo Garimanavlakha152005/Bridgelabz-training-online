@@ -1,6 +1,8 @@
+
 import java.util.Scanner;
 
 class OddEven {
+
     public static void main(String[] args) {
         Scanner scan = new Scanner(System.in);
 
@@ -16,7 +18,7 @@ class OddEven {
                 }
             }
         } else {
-            System.out.println("Enter a natural number.");
+            System.out.println("Enter a natural number: ");
         }
 
         scan.close();

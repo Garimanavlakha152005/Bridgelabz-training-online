@@ -1,6 +1,8 @@
+
 import java.util.Scanner;
 
 class FactorsBelow100 {
+
     public static void main(String[] args) {
         Scanner scan = new Scanner(System.in);
 
@@ -14,7 +16,7 @@ class FactorsBelow100 {
                 }
             }
         } else {
-            System.out.println("Enter a positive number below 100.");
+            System.out.println("Enter a positive number below 100");
         }
 
         scan.close();

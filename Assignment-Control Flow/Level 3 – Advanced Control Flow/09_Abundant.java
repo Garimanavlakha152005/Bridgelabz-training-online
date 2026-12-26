@@ -22,7 +22,7 @@ class Abundant {
                 System.out.println(num + " is not an Abundant Number");
             }
         } else {
-            System.out.println("Enter a positive number.");
+            System.out.println("Invalid Input!!");
         }
 
         scan.close();

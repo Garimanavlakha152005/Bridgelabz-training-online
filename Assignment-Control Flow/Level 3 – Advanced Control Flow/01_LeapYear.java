@@ -1,3 +1,4 @@
+
 import java.util.Scanner;
 
 class LeapYear {
@@ -18,7 +19,7 @@ class LeapYear {
                 System.out.println(year + " is not a Leap Year");
             }
         } else {
-            System.out.println("Enter a year from 1582 onwards.");
+            System.out.println("Enter a year from 1582 onwards!!");
         }
 
         scan.close();

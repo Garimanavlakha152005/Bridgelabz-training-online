@@ -8,9 +8,9 @@ class Divisible {
         int num = scan.nextInt();
 
         if (num % 5 == 0) {
-            System.out.println("Is the number " + num + " divisible by 5? Yes");
+            System.out.println(num + " is divisible by 5");
         } else {
-            System.out.println("Is the number " + num + " divisible by 5? No");
+            System.out.println(num + " is not divisible by 5");
         }
 
         scan.close();

@@ -1,6 +1,8 @@
+
 import java.util.Scanner;
 
 class PowerFor {
+
     public static void main(String[] args) {
         Scanner scan = new Scanner(System.in);
 
@@ -19,7 +21,7 @@ class PowerFor {
 
             System.out.println("Answer: " + result);
         } else {
-            System.out.println("Enter positive numbers.");
+            System.out.println("Invalid Input !!");
         }
 
         scan.close();

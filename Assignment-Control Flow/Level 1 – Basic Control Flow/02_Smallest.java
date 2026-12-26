@@ -14,9 +14,9 @@ class Smallest {
         int c = scan.nextInt();
 
         if (a <= b && a <= c) {
-            System.out.println("Is the first number the smallest? Yes");
+            System.out.println("First number is the smallest");
         } else {
-            System.out.println("Is the first number the smallest? No");
+            System.out.println("First number is not the smallest");
         }
 
         scan.close();

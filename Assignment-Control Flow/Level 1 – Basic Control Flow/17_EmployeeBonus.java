@@ -1,6 +1,8 @@
+
 import java.util.Scanner;
 
 class EmployeeBonus {
+
     public static void main(String[] args) {
         Scanner scan = new Scanner(System.in);
 
