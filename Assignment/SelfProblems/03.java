@@ -1,0 +1,23 @@
+// 3. Power Calculation
+// Write a program that takes two numbers as input: a base and an exponent,
+// and prints the result of base raised to the exponent (without using loops or
+// conditionals).
+
+import java.util.Scanner;
+
+class PowerCalculation{
+    public static void main(String[] args) {
+
+        Scanner scan = new Scanner(System.in);
+
+        System.out.print("Enter base: ");
+        double base = scan.nextDouble();
+
+        System.out.print("Enter exponent: ");
+        double exponent = scan.nextDouble();
+
+        double result = Math.pow(base, exponent);
+
+        System.out.println("Result = " + String.format("%.2f",result));
+    }
+}
